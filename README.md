@@ -21,11 +21,11 @@ This is a simple Python script that allows you to download all the videos from a
     ```
     pip install yt-dlp
     ```
-3.  Download the `youtube_downloader_v2.py` script.
+3.  Download the `youtube_downloader.py` script.
 4.  Open a terminal or command prompt and navigate to the directory where you saved the script.
 5.  Run the script using the following command:
     ```
-    python youtube_downloader_v2.py
+    python youtube_downloader.py
     ```
 6.  The script will prompt you to enter the YouTube playlist link.
 7.  Then, it will ask you to enter the folder where you want to save the videos.
